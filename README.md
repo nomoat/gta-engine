@@ -103,3 +103,7 @@ SharedArrayBuffer + Atomics 做跨线程同步是同一套做法。
   mesh/texture → 渲染 60 帧）。
 - 浏览器 `http://localhost:8790/`：同样的管线在 wasm 里跑通，HTTP 日志里应看到
   对 `game.bundle` 的多个 `206 Partial Content` 字节区间请求。
+
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE)。
